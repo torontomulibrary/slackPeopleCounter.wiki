@@ -1,4 +1,4 @@
-\tA slack bot that prompts workers in the DME lab every hour to complete a room count. This bot will place all of that data in a google sheet, for data tracking purposes.
+A slack bot that prompts workers in the DME lab every hour to complete a room count. This bot will place all of that data in a google sheet, for data tracking purposes.
 
 # Requirements
 * Completely new Google Account, not associated with enterprise (I use dme.counter@gmail.com)
